@@ -2,36 +2,14 @@
 
 [中文](README.md) · [Project index](https://github.com/AndyZhang666666/AndyZhang666666/blob/main/PROJECTS.en.md)
 
-If I owned this product, what would I change and how would I judge it?
+**What would change my mind about a product decision?** Three essays in Chinese, based on public interfaces in September 2026. The last column names a question I would test.
 
-## Product decisions
+| Essay and date | What I examined | An interpretation to test |
+| --- | --- | --- |
+| [Kling](teardowns/kling.md) · Sep 2026 | Web, free and paid plans. About 30 text-to-video and 30 image-to-video generations. | Does better control over retries reduce the cost of a usable clip? |
+| [Doubao](teardowns/doubao.md) · Sep 2026 | iOS and web, free account. About 20 comparisons. | Would clearer expectations change which tasks people repeat? |
+| [Wenku AI](teardowns/wenku-ai.md) · Sep 2026 | Web and app, comparing free access with a short membership. | Does AI add new subscribers or shift where existing customers pay? |
 
-- Compare scenarios, capability boundaries, failure handling and monetisation with one framework.
-- Separate external observations from implementation hypotheses; no implied insider knowledge.
-- Include a disagreement and a concrete next step in each analysis.
+These are observations made as a user. Each essay includes a counterargument. Backend designs and business effects are hypotheses. My internship at Baidu does not establish access to internal data.
 
-## Walkthrough
-
-1. Read FRAMEWORK.md for the six fixed dimensions.
-2. Compare the dated Kling, Doubao and Wenku AI analyses, including value and payment moments.
-3. Use TEMPLATE.md for a new teardown with explicit observation dates and evidence.
-
-## Run mode and limits
-
-A writing project, not a runnable demo. The three analyses describe their observation period; current products may differ. Architecture hypotheses and proposed metrics are not official facts.
-
-## Read the analyses
-
-- [Kling](teardowns/kling.md): controllability and the cost of failed generations.
-- [Doubao](teardowns/doubao.md): setting expectations and finding a value moment.
-- [Wenku AI](teardowns/wenku-ai.md): generation inside an existing paid funnel.
-
-The articles are in Chinese. They use public information and ordinary product use; the author’s Baidu internship is not evidence of access to internal product data.
-
-## Documentation
-
-- [Framework](FRAMEWORK.md)
-- [Template](TEMPLATE.md)
-- [Implementation details and original records, Chinese](README.md)
-
-Use the repository’s existing licence and notices. This update does not change usage rights.
+[Six questions I use](FRAMEWORK.md) · [Writing template](TEMPLATE.md) · [Full discussion in Chinese](README.md)
