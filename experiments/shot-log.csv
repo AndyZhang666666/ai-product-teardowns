@@ -1,0 +1,7 @@
+scene,condition,attempt,blind_id,model,settings,input_revision,hand_ok,joins_in,joins_out,accept_in_cut,technical_failure,cost,cost_unit,selection_seconds,performance_notes
+door,plain,1,,,,,,,,,,,,,
+door,plain,2,,,,,,,,,,,,,
+door,plain,3,,,,,,,,,,,,,
+door,specified,1,,,,,,,,,,,,,
+door,specified,2,,,,,,,,,,,,,
+door,specified,3,,,,,,,,,,,,,
